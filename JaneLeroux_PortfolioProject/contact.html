@@ -44,6 +44,47 @@
                 </div>
             </div>
         </div>
+
+        <div class="section-1-boxes">
+            <h2>Contact Form</h2>
+            <div class="section-1-boxes-list contact-form">
+                <div class="section-1-boxes-box contact-box">
+                    <form id="form-contact" novalidate>
+                        <div class="name-input box">
+                            <div>
+                                <label>First Name</label><br>
+                                <input class="input-text special-input" type="text" id="fname" name="fname" placeholder="Enter your first name..." minlength="1" maxlength="100" required>
+                                <p class="error fname-err" hidden>You must enter your first name</p>
+                            </div>
+                            <div>
+                                <label>Last Name</label><br>
+                                <input class="input-text" type="text" id="lname" name="lname" placeholder="Enter your last name..." minlength="1" maxlength="100" required>
+                                <p class="error lname-err" hidden>You must enter your last name</p>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <label>Email</label><br>
+                            <input class="input-text" type="email" id="email" name="email" placeholder="Enter your email..." minlength="1" maxlength="100"required>
+                            <p class="error email-err" hidden>You must enter your email</p>
+                            <p class="error email-err-invalid" hidden>You must enter a valid email</p>
+                        </div>
+                        <div class="box message-box">
+                             <label>Your Message</label>
+                             <input class="input-text" id="subject" name="subject" placeholder="Your subject..." required>
+                             <p class="error subject-err" hidden>You must enter a subject</p>
+                             <textarea class="input-text" id="message" name="message" placeholder="Your message..." required></textarea>
+                             <p class="error message-err" hidden>You must enter a message</p>
+                        </div>
+                        <div class="box">
+                            <button type="submit">Submit</button>
+                            <button type="reset">Clear</button>
+                            <p class="error button-err" hidden>You must fill every field</p>
+                            <p class="success button-succ" hidden>Form Submitted</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
     </main>
 
     <div id="back-button">

@@ -24,6 +24,8 @@ DEFINING COLORS
     --section-box-bg: #ffc2a3;
     --section-box-text: #382032;
     --light-background: url(../images/BanffMountains.jpg);
+    --error-message-color: crimson;
+    --success-message-color: rgb(8, 163, 86);
 }
 body.dark-mode {
     --bg-color: #1b3a69;
@@ -47,7 +49,9 @@ body.dark-mode {
     --section-header-text: #dec1b6;
     --section-box-bg: #31747e;
     --section-box-text: #dec1b6;
-    --light-background: url(../images/DuskMountains.jpg)
+    --light-background: url(../images/DuskMountains.jpg);
+    --error-message-color: orange;
+    --success-message-color: rgb(56, 243, 150); 
 }
 
 
@@ -357,38 +361,6 @@ li a:hover i {
 }
 
 
-
-.progress-indicator {
-    width: 100%;
-    padding: 5px;
-}
-progress.progress-fill {
-    width: 95%;
-    -webkit-appearance: none;
-    -moz-appearance: none;
-    appearance: none;
-    border: none;
-    border-radius: 8px;
-    overflow: hidden;
-    background-color: var(--bg-color);
-    transition: background-color 1s ease, color 1s ease;
-}
-progress.progress-fill::-webkit-progress-bar {
-    background-color: var(--bg-color);
-    transition: background-color 1s ease, color 1s ease;
-}
-progress.progress-fill::-webkit-progress-value {
-    background-color: var(--button-bg-color);
-    border-radius: 8px;
-    transition: inline-size 1s ease-out, background-color 1s ease, color 1s ease;
-}
-progress.progress-fill::-moz-progress-bar {
-    background-color: var(--button-bg-color);
-    border-radius: 8px;
-    transition: inline-size 1s ease-out, background-color 1s ease, color 1s ease;
-}
-
-
 .section-1-boxes-box-list.social-icons {
     gap: 20px;  
 }
@@ -397,4 +369,48 @@ progress.progress-fill::-moz-progress-bar {
 }
 #email-personal {
     text-decoration: underline;
+}
+
+
+.error {
+    color:var(--error-message-color)
+}
+.success {
+    color: var(--success-message-color);
+}
+label {
+    font-size: 25px;
+}
+.name-input {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.box {
+    margin: 10px 0px 10px 0px;
+}
+.input-text {
+    width: 100%;
+    border: 2px solid var(--title-header-color);
+    border-radius: 5px;
+    padding: 5px;
+    background-color: var(--bg-color);
+    color: var(--section-box-text);
+}
+textarea {
+    height: 100px;
+    background-color: var(--bg-color);
+    color: var(--section-box-text);
+}
+.contact-form {
+    place-items: center;
+}
+.contact-box {
+    width: 50%;
+}
+.special-input {
+    width: 95%;
+}
+form {
+    padding-right: 20px;
+    padding-left: 5px;
 }
