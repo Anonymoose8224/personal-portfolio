@@ -361,6 +361,46 @@ li a:hover i {
 }
 
 
+.section-2-boxes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 50px;
+}
+.section-2-boxes h2 {
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: var(--section-header-bg);
+    color: var(--section-header-text);
+    padding: 50px;
+    border-radius: 10px;
+    grid-column: span 2;
+}
+.section-2-boxes h3 {
+    font-size: 40px;
+}
+.section-2-boxes button {
+    grid-column: 2;
+    width: max-content;
+    justify-self: center;
+}
+.section-2-boxes-list {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+.section-2-boxes-box {
+    background-color: var(--section-box-bg);
+    text-align: center;
+    font-size: 40px;
+    padding: 40px 20px;
+    border-radius: 10px;
+    color: var(--section-box-text);
+}
+
+
 .section-1-boxes-box-list.social-icons {
     gap: 20px;  
 }

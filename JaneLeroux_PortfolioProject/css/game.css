@@ -1,0 +1,18 @@
+.game-introduction ol {
+    margin: 60px;
+    font-size: 30px;
+    text-align: left;
+}
+.game-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.game-area {
+    border: 3px solid var(--header-header-text-color);
+    background-color: var(--button-hover-color);
+}
+.game {
+    display: flex;
+    justify-content: center;
+}

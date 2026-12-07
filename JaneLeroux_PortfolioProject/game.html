@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Game</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/game.css">
     <script src="js/script.js" defer></script>
+    <script src="js/game.js" defer></script>
 </head>
 <body>
     <div id="button-menu">
@@ -26,6 +28,61 @@
     <header id="title">
         <h1>Snake Game</h1>
     </header>
+
+    <main>
+        <div class="game-introduction">
+            <div class="section-1-boxes">
+                <h2>Rules to Snake</h2>
+                <div class="section-1-boxes-box-list">
+                    <div class="section-1-boxes-box">
+                        <ol>
+                            <li>The snake moves on its own in the direction it's facing, use WASD to change its direction, however you cannot reverse straight back on yourself.</li>
+                            <li>Food will appear around the game area, run into it to eat it and grow.</li>
+                            <li>Do not run into your body or into the walls, you will lose the game.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="game-information">
+            <div class="section-3-boxes">
+                <h2>Game Information</h2>
+                <div class="section-3-boxes-list">
+                    <div class="section-3-boxes-box">
+                        <h3>Score</h3>
+                        <p id="score">
+                            0
+                        </p>
+                    </div>
+                    <div class="section-3-boxes-box">
+                        <h3>Time</h3>
+                        <p id="time">
+                            0
+                        </p>
+                    </div>
+                    <div class="section-3-boxes-box">
+                        <h3>High Score</h3>
+                        <p id="high-score">
+                            0
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="game-buttons">
+            <button id="start-game">START GAME</button>
+            <button id="reset-game">RESET GAME</button>
+        </div>
+
+        <div class="game">
+            <canvas id="game-area" class="game-area" width="900" height="900"></canvas>
+        </div>
+        
+        <div class="messages">
+            <p id="message">
+            </p>
+        </div>
+    </main>
 
     <div id="back-button">
             <button id="back-to-index">Back to Main Menu</button>
