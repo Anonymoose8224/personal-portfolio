@@ -58,7 +58,7 @@ body.dark-mode {
 
 *{
     font-family: 'Courier New', Courier, monospace;
-    transition: background-color 1s ease, color 1s ease, background-image 1s ease;
+    transition: background-color 1s ease, color 1s ease, background-image 1s ease, border 1s ease;
 }
 p {
     font-weight: bold;
@@ -358,6 +358,11 @@ li a:hover i {
 .section-1-boxes-box-item {
     flex: 1 1 calc(33.333% - 10px);
     box-sizing: border-box;
+}
+.section-1-boxes-box img {
+    width: 50%;
+    border: 2px solid var(--button-text-color);
+    border-radius: 10px;
 }
 
 
