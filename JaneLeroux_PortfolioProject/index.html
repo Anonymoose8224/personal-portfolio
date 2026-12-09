@@ -1,96 +1,106 @@
 <!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Index</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
     <script src="js/script.js" defer></script>
-</head>
+  </head>
 
-<body>
+  <body>
     <div id="button-menu">
-        <button id="nav-button" aria-expanded="false" aria-controls="main-nav">☰</button>
-        <button id="brightness-button" aria-label="Toggle dark mode">⛭</button>
+      <button id="nav-button" aria-expanded="false" aria-controls="main-nav">
+        ☰
+      </button>
+      <button id="brightness-button" aria-label="Toggle dark mode">⛭</button>
     </div>
     <nav id="main-nav" class="hidden">
-        <h2>Navigation</h2>
+      <h2>Navigation</h2>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
         <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="skills.html">Skills</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <ul>
-                <li id="main-nav-game"><a href="game.html">Game</a></li>
-            </ul>
-            <li><a href="contact.html">Contact</a></li>
+          <li id="main-nav-game"><a href="game.html">Game</a></li>
         </ul>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
     </nav>
     <header id="index-header">
-        <div class="index-header-box" id="index-header-box-text">
-            <h1>Jane Leroux</h1>
-            <h2>Computer Programming Student</h2>
-            <p>I am a 22 year-old student at College LaSalle, located in Montreal. I am a fast-learner who loves solving
-                logic-centered problems.</p>
-            <button id="index-contact-button">Contact Me</button>
-        </div>
-        <div class="index-header-box" id="index-header-box-image">
-            <img src="#" alt="Portfolio Picture">
-        </div>
+      <div class="index-header-box" id="index-header-box-text">
+        <h1>Jane Leroux</h1>
+        <h2>Computer Programming Student</h2>
+        <p>
+          I am a 22 year-old student at College LaSalle, located in Montreal. I
+          am a fast-learner who loves solving logic-centered problems.
+        </p>
+        <button id="index-contact-button">Contact Me</button>
+      </div>
+      <div class="index-header-box" id="index-header-box-image">
+        <img src="#" alt="Portfolio Picture" />
+      </div>
     </header>
 
     <main id="main">
-        <div id="title">
-            <h1>Welcome!</h1>
-            <p>Hello! I am Jane Leroux and welcome to my portfolio!</p>
-            <button id="index-about-button">About Me</button>
-        </div>
+      <div id="title">
+        <h1>Welcome!</h1>
+        <p>Hello! I am Jane Leroux and welcome to my portfolio!</p>
+        <button id="index-about-button">About Me</button>
+      </div>
 
-        <div class="section-3-boxes">
-            <h2>Overview of my Technical Skills</h2>
-            <div class="section-3-boxes-list">
-                <div class="section-3-boxes-box">
-                    <h4>HTML, CSS, JavaScript</h4>
-                </div>
-                <div class="section-3-boxes-box">
-                    <h4>C++</h4>
-                </div>
-                <div class="section-3-boxes-box">
-                    <h4>C#</h4>
-                </div>
-            </div>
-            <button id="index-skills-button">My Skills</button>
+      <div class="section-3-boxes">
+        <h2>Overview of my Technical Skills</h2>
+        <div class="section-3-boxes-list">
+          <div class="section-3-boxes-box">
+            <h4>HTML, CSS, JavaScript</h4>
+          </div>
+          <div class="section-3-boxes-box">
+            <h4>C++</h4>
+          </div>
+          <div class="section-3-boxes-box">
+            <h4>C#</h4>
+          </div>
         </div>
+        <button id="index-skills-button">My Skills</button>
+      </div>
 
-        <div class="section-3-boxes">
-            <h2>My Latest Projects</h2>
-            <div class="section-3-boxes-list">
-                <div class="section-3-boxes-box">
-                    <h4>Project 1</h4>
-                </div>
-                <div class="section-3-boxes-box">
-                    <h4>Project 2</h4>
-                </div>
-                <div class="section-3-boxes-box">
-                    <h4>Project 3</h4>
-                </div>
-                <button id="index-projects-button">My Projects</button>
-            </div>
+      <div class="section-3-boxes">
+        <h2>My Latest Projects</h2>
+        <div class="section-3-boxes-list">
+          <div class="section-3-boxes-box">
+            <h4>Project 1</h4>
+          </div>
+          <div class="section-3-boxes-box">
+            <h4>Project 2</h4>
+          </div>
+          <div class="section-3-boxes-box">
+            <h4>Project 3</h4>
+          </div>
         </div>
+        <button id="index-projects-button">My Projects</button>
+      </div>
     </main>
     <footer>
-        <p>&copy; 2026 Jane Leroux. All rights reserved.</p>
-        <div class="footer-nav">
-            <a href="index.html">Main Menu</a>
-            <a href="about.html">About</a>
-            <a href="skills.html">Skills</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Contact</a>
-        </div>
-        <a href="https://github.com/Anonymoose8224" class="footer-github"><i class="fa fa-github" style="font-size:36px"></i></a>
-        <a href="https://www.linkedin.com/feed/" class="footer-github"><i class="fa fa-linkedin-square" style="font-size:36px"></i></a>
+      <p>&copy; 2026 Jane Leroux. All rights reserved.</p>
+      <div class="footer-nav">
+        <a href="index.html">Main Menu</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="https://github.com/Anonymoose8224" class="footer-github"
+        ><i class="fa fa-github" style="font-size: 36px"></i
+      ></a>
+      <a href="https://www.linkedin.com/feed/" class="footer-github"
+        ><i class="fa fa-linkedin-square" style="font-size: 36px"></i
+      ></a>
     </footer>
-</body>
-
+  </body>
 </html>
