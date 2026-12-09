@@ -266,6 +266,9 @@ li a:hover i {
     border-radius: 10px;
     color: var(--section-box-text);
 }
+.section-3-boxes-box img {
+    width: 75%;
+}
 
 .section-4-boxes {
     display: grid;
