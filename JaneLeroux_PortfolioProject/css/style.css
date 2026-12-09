@@ -475,3 +475,32 @@ form {
     border-radius: 10px;
     color: var(--button-text-color);
 }
+
+footer {
+    background-color: var(--header-header-text-color);
+    color: var(--bg-color);
+    text-align: center;
+    padding: 30px;
+}
+.footer-nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--bg-color);
+}
+.footer-nav a:hover {
+    color: var(--nav-text-hover-color);
+}
+.footer-nav {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+.footer-github {
+    gap: 30px;
+}
+.footer-github i {
+    color: var(--bg-color);
+}
+.footer-github i:hover {
+    color: var(--nav-text-hover-color);
+}
