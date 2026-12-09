@@ -43,3 +43,35 @@ const mainNav = document.getElementById('main-nav');
 navButton?.addEventListener('click', () => {
     mainNav.classList.toggle('hidden');
 });
+
+
+//PROJECTS NAVIGATION BUTTONS
+const toProductManagementButton = document.getElementById("productmanagement-button");
+const toShopWebsiteButton = document.getElementById("shopwebsite-button");
+const toTimeTableButton = document.getElementById("timetable-button");
+const toFragmentumButton = document.getElementById("fragmentum-button");
+const toLearningTheRoomButton = document.getElementById("learningtheroom-button");
+const toWitchGameButton = document.getElementById("witchgame-button");
+const toArtistDatabaseButton = document.getElementById("artistdatabase-button");
+
+toProductManagementButton?.addEventListener('click', () => {
+    window.location.href = 'projects/project-01/index.html';
+});
+toShopWebsiteButton?.addEventListener('click', () => {
+    window.location.href = 'projects/project-02/index.html';
+});
+toTimeTableButton?.addEventListener('click', () => {
+    window.location.href = 'projects/project-03/index.html';
+});
+toFragmentumButton?.addEventListener('click', () => {
+    window.location.href = 'projects/additional-projects/project-04/index.html';
+});
+toLearningTheRoomButton?.addEventListener('click', () => {
+    window.location.href = 'projects/additional-projects/project-05/index.html';
+});
+toWitchGameButton?.addEventListener('click', () => {
+    window.location.href = 'projects/additional-projects/project-06/index.html';
+});
+toArtistDatabaseButton?.addEventListener('click', () => {
+    window.location.href = 'projects/additional-projects/project-07/index.html';
+});
