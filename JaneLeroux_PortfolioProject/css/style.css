@@ -367,6 +367,21 @@ li a:hover i {
     border: 2px solid var(--button-text-color);
     border-radius: 10px;
 }
+.section-1-boxes-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    justify-items: center;
+    align-items: start;
+    gap: 32px;
+    margin: 50px auto;
+}
+.section-1-boxes-images img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+}
 
 
 .section-2-boxes {

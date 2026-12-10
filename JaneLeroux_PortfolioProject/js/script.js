@@ -52,7 +52,6 @@ const toTimeTableButton = document.getElementById("timetable-button");
 const toFragmentumButton = document.getElementById("fragmentum-button");
 const toLearningTheRoomButton = document.getElementById("learningtheroom-button");
 const toWitchGameButton = document.getElementById("witchgame-button");
-const toArtistDatabaseButton = document.getElementById("artistdatabase-button");
 
 toProductManagementButton?.addEventListener('click', () => {
     window.location.href = 'projects/project-01/index.html';
@@ -71,7 +70,4 @@ toLearningTheRoomButton?.addEventListener('click', () => {
 });
 toWitchGameButton?.addEventListener('click', () => {
     window.location.href = 'projects/additional-projects/project-06/index.html';
-});
-toArtistDatabaseButton?.addEventListener('click', () => {
-    window.location.href = 'projects/additional-projects/project-07/index.html';
 });
