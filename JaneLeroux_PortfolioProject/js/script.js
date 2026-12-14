@@ -101,3 +101,27 @@ document.querySelectorAll('.section-toggle').forEach((toggle) => {
         }
     });
 });
+
+
+//SITE OPENING CODE
+document.getElementById('productmanagement-button-site')?.addEventListener('click', () => {
+    window.open('https://anonymoose8224.github.io/Product-Management/', '_blank');
+});
+document.getElementById('productmanagement-button-link')?.addEventListener('click', () => {
+    window.open('https://github.com/Anonymoose8224/Product-Management', '_blank');
+});
+document.getElementById('shopwebsite-button-site')?.addEventListener('click', () => {
+    window.open('https://anonymoose8224.github.io/ResponsiveShop/', '_blank');
+});
+document.getElementById('shopwebsite-button-link')?.addEventListener('click', () => {
+    window.open('https://github.com/Anonymoose8224/ResponsiveShop', '_blank');
+});
+document.getElementById('timetable-button-site')?.addEventListener('click', () => {
+    window.open('https://anonymoose8224.github.io/TimeTable/', '_blank');
+});
+document.getElementById('timetable-button-link')?.addEventListener('click', () => {
+    window.open('https://github.com/Anonymoose8224/TimeTable', '_blank');
+});
+document.getElementById('learningtheroom-button-link')?.addEventListener('click', () => {
+    window.open('https://github.com/Anonymoose8224/Lazyspresso-Learning_The_Room', '_blank');
+});

@@ -81,6 +81,15 @@
     .section-1-boxes h2 {
         font-size: 30px;
     }
+    .section-2-boxes h2 {
+        font-size: 30px;
+    }
+    .section-3-boxes h2 {
+        font-size: 30px;
+    }
+    .section-4-boxes h2 {
+        font-size: 30px;
+    }
     p {
         font-size: 20px;
     }
@@ -142,5 +151,13 @@
     }
     .messages {
         display: none;
+    }
+    .section-1-boxes-box-list {
+        flex-direction: column;
+        padding: 0;
+    }
+    .section-1-boxes-box-item {
+        flex: none;
+        margin-bottom: 10px;
     }
 }
