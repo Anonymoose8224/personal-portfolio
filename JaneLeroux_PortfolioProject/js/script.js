@@ -40,8 +40,18 @@ modeButton?.addEventListener('click', () => {
 //MAKING NAV INVISIBLE AND VISIBLE
 const navButton = document.getElementById('nav-button');
 const mainNav = document.getElementById('main-nav');
+const mobileQuery = window.matchMedia('(max-width: 768px)');
+
 navButton?.addEventListener('click', () => {
-    mainNav.classList.toggle('hidden');
+    if (!mobileQuery.matches) return;
+    const isHidden = mainNav.classList.toggle('hidden');
+    navButton.setAttribute('aria-expanded', String(!isHidden));
+});
+
+// Close the menu when switching between mobile and desktop
+mobileQuery.addEventListener('change', () => {
+    mainNav.classList.add('hidden');
+    navButton?.setAttribute('aria-expanded', 'false');
 });
 
 
@@ -70,4 +80,24 @@ toLearningTheRoomButton?.addEventListener('click', () => {
 });
 toWitchGameButton?.addEventListener('click', () => {
     window.location.href = 'projects/additional-projects/project-06/index.html';
+});
+
+//SHOW/HIDE SECTIONS WHEN CLICKING THE SUBTITLE
+document.querySelectorAll('.section-toggle').forEach((toggle) => {
+    const section = toggle.parentElement;
+    section.classList.add('collapsed');
+    toggle.setAttribute('aria-expanded', 'false');
+
+    function toggleSection() {
+        const isCollapsed = section.classList.toggle('collapsed');
+        toggle.setAttribute('aria-expanded', String(!isCollapsed));
+    }
+
+    toggle.addEventListener('click', toggleSection);
+    toggle.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleSection();
+        }
+    });
 });

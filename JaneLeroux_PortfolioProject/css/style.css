@@ -115,23 +115,34 @@ li a:hover i {
 }
 
 
+#nav-button {
+    display: none;
+}
 #main-nav {
     background-color: var(--nav-panel-color);
-    padding: 30px;
-    top: 70px;
-    left: 0;
-    width: auto;
-    height: auto;
-    position: fixed;
+    padding: 15px 30px;
     box-sizing: border-box;
-    z-index: 1000;
-    transition: transform 1s ease-in-out, background-color 1s ease, color 1s ease;
+    transition: background-color 1s ease, color 1s ease;
 }
-#main-nav.hidden {
-    transform: translateY(-100%);
+#main-nav h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+#main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+#main-nav li {
+    margin: 0;
 }
 #main-nav a {
-    gap: 25px;
     color: var(--nav-text-color);
     font-size: 20px;
     text-decoration: none;
@@ -140,21 +151,14 @@ li a:hover i {
 #main-nav a:hover {
     color: var(--nav-text-hover-color);
 }
-#main-nav ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-}
-#main-nav li {
-    margin-top: 20px;
-    margin-bottom: 10px;
-}
-#main-nav-game {
-    margin-left: 15px;
-}
-#main-nav h2 {
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 30px;
+#main-nav, #main-nav.hidden {
+    display: block;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1002;
+    background-color: transparent;
+    transform: none;
 }
 #back-button {
     display: flex;
@@ -521,4 +525,11 @@ footer {
 }
 .footer-github i:hover {
     color: var(--nav-text-hover-color);
+}
+
+.section-toggle {
+    cursor: pointer;
+}
+.collapsed > *:not(.section-toggle) {
+    display: none;
 }

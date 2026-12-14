@@ -87,4 +87,60 @@
     .section-1-boxes li {
         font-size: 20px;
     }
+
+    #nav-button {
+        display: inline-block;
+    }
+    #main-nav {
+        background-color: var(--nav-panel-color);
+        padding: 30px;
+        top: 70px;
+        left: 0;
+        width: auto;
+        height: auto;
+        position: fixed;
+        z-index: 1000;
+        transition: transform 1s ease-in-out, background-color 1s ease, color 1s ease;
+    }
+    #main-nav.hidden {
+        transform: translateY(-100%);
+        background-color: var(--nav-panel-color);
+        z-index: 1000;
+        position: fixed;
+        top: 70px;
+        left: 0;
+    }
+    #main-nav h2 {
+        position: static;
+        width: auto;
+        height: auto;
+        overflow: visible;
+        clip: auto;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 30px;
+    }
+    #main-nav ul {
+        display: block;
+    }
+    #main-nav li {
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    #main-nav-game {
+        margin-left: 15px;
+    }
+
+    .game {
+        display: none;
+    }
+    #mobile-game-message {
+        display: block;
+    }
+    .game-buttons button {
+        pointer-events: none;
+        opacity: 0.5;
+    }
+    .messages {
+        display: none;
+    }
 }

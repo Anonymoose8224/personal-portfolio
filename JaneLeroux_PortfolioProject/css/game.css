@@ -16,3 +16,8 @@
     display: flex;
     justify-content: center;
 }
+
+#mobile-game-message {
+    display: none;
+    text-align: center;
+}
