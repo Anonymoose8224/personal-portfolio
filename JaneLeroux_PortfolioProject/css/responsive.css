@@ -160,4 +160,7 @@
         flex: none;
         margin-bottom: 10px;
     }
+    #portfolio-image {
+        margin: auto;
+    }
 }

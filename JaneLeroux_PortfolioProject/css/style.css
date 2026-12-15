@@ -499,15 +499,15 @@ form {
 }
 
 footer {
-    background-color: var(--header-header-text-color);
-    color: var(--bg-color);
+    background-color: var(--nav-panel-color);
+    color: var(--nav-text-color);
     text-align: center;
     padding: 30px;
 }
 .footer-nav a {
     text-decoration: none;
     font-weight: bold;
-    color: var(--bg-color);
+    color: var(--nav-text-color);
 }
 .footer-nav a:hover {
     color: var(--nav-text-hover-color);
@@ -521,7 +521,7 @@ footer {
     gap: 30px;
 }
 .footer-github i {
-    color: var(--bg-color);
+    color: var(--nav-text-color);
 }
 .footer-github i:hover {
     color: var(--nav-text-hover-color);
@@ -532,4 +532,12 @@ footer {
 }
 .collapsed > *:not(.section-toggle) {
     display: none;
+}
+
+#portfolio-image {
+    width: 95%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 100px;
+    border: 2px solid var(--header-header-text-color);
 }
