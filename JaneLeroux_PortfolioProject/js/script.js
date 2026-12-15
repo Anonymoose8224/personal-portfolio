@@ -64,22 +64,22 @@ const toLearningTheRoomButton = document.getElementById("learningtheroom-button"
 const toWitchGameButton = document.getElementById("witchgame-button");
 
 toProductManagementButton?.addEventListener('click', () => {
-    window.location.href = 'projects/project-01/index.html';
+    window.location.href = 'projects/project-01/productmanagement.html';
 });
 toShopWebsiteButton?.addEventListener('click', () => {
-    window.location.href = 'projects/project-02/index.html';
+    window.location.href = 'projects/project-02/responsiveshop.html';
 });
 toTimeTableButton?.addEventListener('click', () => {
-    window.location.href = 'projects/project-03/index.html';
+    window.location.href = 'projects/project-03/timetable.html';
 });
 toFragmentumButton?.addEventListener('click', () => {
-    window.location.href = 'projects/additional-projects/project-04/index.html';
+    window.location.href = 'projects/additional-projects/project-04/fragmentum.html';
 });
 toLearningTheRoomButton?.addEventListener('click', () => {
-    window.location.href = 'projects/additional-projects/project-05/index.html';
+    window.location.href = 'projects/additional-projects/project-05/learningtheroom.html';
 });
 toWitchGameButton?.addEventListener('click', () => {
-    window.location.href = 'projects/additional-projects/project-06/index.html';
+    window.location.href = 'projects/additional-projects/project-06/witchgame.html';
 });
 
 //SHOW/HIDE SECTIONS WHEN CLICKING THE SUBTITLE
