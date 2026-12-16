@@ -206,4 +206,15 @@
         margin: 30px;
         font-size: 24px;
     }
+    .section-1-boxes, .section-2-boxes, .section-3-boxes, .section-4-boxes {
+        margin: 50px;
+        width: auto;
+    }
+    .special-input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .name-input {
+        gap: 20px;
+    }
 }
