@@ -164,3 +164,46 @@
         margin: auto;
     }
 }
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    #index-header {
+        grid-template-columns: 1fr 1fr;
+        padding: 150px 40px;
+        column-gap: 40px;
+    }
+    #index-header-box-text {
+        grid-column: 1;
+    }
+    #index-header-box-image {
+        grid-column: 2;
+    }
+    #title {
+        padding: 80px 40px;
+    }
+    p {
+        font-size: 24px;
+    }
+    .section-1-boxes h2, .section-2-boxes h2, .section-3-boxes h2, .section-4-boxes h2 {
+        font-size: 35px;
+        padding: 30px;
+    }
+    .section-1-boxes-box, .section-2-boxes-box, .section-3-boxes-box, .section-4-boxes-box {
+        font-size: 28px;
+    }
+    .section-4-boxes-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .section-1-boxes-images {
+        gap: 20px;
+    }
+    .contact-box {
+        width: 75%;
+    }
+    .projects-subtitle h1 {
+        width: 85%;
+    }
+    .game-introduction ol {
+        margin: 30px;
+        font-size: 24px;
+    }
+}

@@ -313,10 +313,6 @@ li a:hover i {
     color: var(--section-box-text);
 }
 
-.section-images {
-    display: flex;
-}
-
 .section-1-boxes {
     display: grid;
     grid-template-columns: 1fr;
@@ -538,6 +534,19 @@ footer {
     width: 95%;
     height: auto;
     border-radius: 10px;
-    margin-top: 100px;
+    margin-top: 20px;
+    border: 2px solid var(--header-header-text-color);
+}
+.section-images {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.about-image {
+    flex: 1;
+    min-width: 0;
+    height: auto;
+    border-radius: 10px;
     border: 2px solid var(--header-header-text-color);
 }
